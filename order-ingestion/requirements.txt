@@ -1,0 +1,17 @@
+fastapi==0.110.1
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+pydantic-settings==2.3.2
+azure-eventhub==5.11.3
+azure-identity==1.15.0
+opentelemetry-api==1.24.0
+opentelemetry-sdk==1.24.0
+opentelemetry-exporter-otlp==1.24.0
+opentelemetry-instrumentation-fastapi==0.44b0
+opentelemetry-instrumentation-httpx==0.44b0
+opentelemetry-instrumentation-azure-sdk==0.44b0
+httpx==0.27.0
+python-dotenv==1.0.1
+prometheus-client==0.19.0
+structlog==24.1.0
+tenacity==8.2.3
